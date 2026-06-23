@@ -1,5 +1,7 @@
 # The Science and Art of Agentic Development
 
+[![Open Presentation](https://img.shields.io/badge/Open-Presentation-blue?style=for-the-badge)](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Ftoolboc%2FThe-Science-and-Art-of-Agentic-Development%2Fmain%2FThe%2520Science%2520and%2520Art%2520of%2520Agentic%2520Development.pptx)
+
 > **Technology builds the bridge. Understanding builds the future.**
 
 This repository contains the projects, articles, demos, tools, and creative experiments featured in my presentation on GPUs, AI agents, local inference, creativity, and human-AI collaboration.
